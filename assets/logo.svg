@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Fondo circular con gradiente -->
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="40%">
+      <stop offset="0%" stop-color="#ff8a4c"/>
+      <stop offset="60%" stop-color="#ff6b35"/>
+      <stop offset="100%" stop-color="#c2410c"/>
+    </radialGradient>
+    <linearGradient id="speedGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6"/>
+      <feOffset dx="0" dy="6" result="offsetblur"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.35"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Círculo principal -->
+  <circle cx="256" cy="256" r="240" fill="url(#bgGrad)"/>
+  <circle cx="256" cy="256" r="240" fill="none" stroke="#1e293b" stroke-width="16"/>
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#fbbf24" stroke-width="3" opacity="0.6"/>
+
+  <!-- Líneas de velocidad (detrás de la moto) -->
+  <g opacity="0.9">
+    <rect x="60" y="240" width="100" height="8" rx="4" fill="url(#speedGrad)"/>
+    <rect x="40" y="270" width="140" height="10" rx="5" fill="url(#speedGrad)"/>
+    <rect x="70" y="300" width="90" height="7" rx="3.5" fill="url(#speedGrad)"/>
+  </g>
+
+  <!-- Moto con bolsa de mandados -->
+  <g filter="url(#shadow)" transform="translate(140, 150)">
+    <!-- Rueda trasera -->
+    <circle cx="50" cy="180" r="42" fill="#1e293b" stroke="#0f172a" stroke-width="6"/>
+    <circle cx="50" cy="180" r="20" fill="#475569"/>
+    <circle cx="50" cy="180" r="8" fill="#fbbf24"/>
+    <!-- Radios rueda trasera -->
+    <g stroke="#94a3b8" stroke-width="3" stroke-linecap="round">
+      <line x1="50" y1="145" x2="50" y2="215"/>
+      <line x1="15" y1="180" x2="85" y2="180"/>
+      <line x1="25" y1="155" x2="75" y2="205"/>
+      <line x1="75" y1="155" x2="25" y2="205"/>
+    </g>
+
+    <!-- Rueda delantera -->
+    <circle cx="220" cy="180" r="42" fill="#1e293b" stroke="#0f172a" stroke-width="6"/>
+    <circle cx="220" cy="180" r="20" fill="#475569"/>
+    <circle cx="220" cy="180" r="8" fill="#fbbf24"/>
+    <g stroke="#94a3b8" stroke-width="3" stroke-linecap="round">
+      <line x1="220" y1="145" x2="220" y2="215"/>
+      <line x1="185" y1="180" x2="255" y2="180"/>
+      <line x1="195" y1="155" x2="245" y2="205"/>
+      <line x1="245" y1="155" x2="195" y2="205"/>
+    </g>
+
+    <!-- Chasis de la moto -->
+    <path d="M 50 180 L 80 120 L 130 110 L 170 130 L 200 160 L 220 180" 
+          fill="none" stroke="#1e293b" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Asiento / cuerpo -->
+    <path d="M 70 130 Q 100 90 160 95 L 190 115 L 175 140 Q 130 135 90 145 Z" 
+          fill="#1e293b" stroke="#0f172a" stroke-width="4"/>
+    
+    <!-- Manubrio -->
+    <path d="M 210 150 L 250 110" stroke="#1e293b" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="252" cy="107" r="10" fill="#fbbf24" stroke="#1e293b" stroke-width="3"/>
+    
+    <!-- Faro delantero -->
+    <ellipse cx="240" cy="145" rx="14" ry="10" fill="#fbbf24" stroke="#1e293b" stroke-width="3"/>
+    <ellipse cx="240" cy="145" rx="6" ry="4" fill="#fef3c7"/>
+
+    <!-- BOLSA DE MANDADOS (en la parte trasera) -->
+    <g transform="translate(15, 30)">
+      <!-- Bolsa principal -->
+      <path d="M 0 20 L 55 20 L 60 100 Q 30 108 0 100 Z" fill="#fff" stroke="#1e293b" stroke-width="4"/>
+      <!-- Tiras de la bolsa -->
+      <path d="M 15 20 Q 15 -5 27 -5 Q 40 -5 40 20" fill="none" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+      <!-- Detalle verde (mercado) -->
+      <path d="M 5 40 Q 30 35 55 40 L 55 50 Q 30 55 5 50 Z" fill="#10b981"/>
+      <!-- Detalle rojo (producto) -->
+      <circle cx="18" cy="65" r="6" fill="#ef4444"/>
+      <circle cx="35" cy="65" r="6" fill="#ef4444"/>
+      <!-- Símbolo de check -->
+      <path d="M 20 85 L 28 93 L 42 75" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Rayo / velocidad simbólica -->
+  <path d="M 380 160 L 350 210 L 375 210 L 340 270" 
+        fill="#fbbf24" stroke="#1e293b" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Texto "TT" para marca pequeña -->
+  <g transform="translate(256, 440)">
+    <text x="0" y="0" text-anchor="middle" font-family="Arial Black, sans-serif" 
+          font-size="52" font-weight="900" fill="#fff" letter-spacing="4">TELOTENGO</text>
+  </g>
+</svg>

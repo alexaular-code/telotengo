@@ -1,0 +1,5 @@
+Rol	Usuario	Contraseña
+👑 Administrador	admin	admin2026
+🎯 Coordinador	coordinador	coord2026
+🛵 Repartidor 1	repartidor1	repartidor2026
+🛵 Repartidor 2	repartidor2	repartidor2026

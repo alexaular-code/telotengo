@@ -1,0 +1,17 @@
+{
+  "name": "TeloTengo · Delivery de Mandados",
+  "short_name": "TeloTengo",
+  "description": "Pide mandados al mercado, ferretería, farmacia, ropa, calzado y más.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffbeb",
+  "theme_color": "#ff6b35",
+  "lang": "es-VE",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
